@@ -31,3 +31,15 @@
   .founder-hero,.founder-values{grid-template-columns:1fr}
   .founder-hero .actions{margin-bottom:0}
 }
+
+/* Community photos */
+.community-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.community-home { gap: clamp(24px, 5vw, 72px); }
+.community-home .community-photo { max-width: 560px; }
+.community-giving { max-width: 420px; margin-block: 24px; }
