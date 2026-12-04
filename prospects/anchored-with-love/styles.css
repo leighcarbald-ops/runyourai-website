@@ -12,3 +12,34 @@
 /* Preserve card hierarchy while exposing consecutive heading levels. */
 .program h2{font-size:1.65rem;letter-spacing:normal;min-height:55px}.note h2{font-size:1.3rem;letter-spacing:normal}.check{min-height:44px}#form-status{overflow-wrap:anywhere}
 @media(max-width:760px){.program h2{min-height:0}}
+
+/* Meet the Founder */
+.founder-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.founder-hero h1{margin-bottom:.24em}
+.founder-role{font-weight:700;color:#6e561f}
+.founder-portrait{width:min(100%,460px);margin-inline:auto;padding:12px;border:1px solid #cdb47e;background:#fff;box-shadow:8px 8px 0 #e6e4d8}
+.founder-portrait img{width:100%;height:auto}
+.founder-story{max-width:710px}
+.founder-story p:last-child,.founder-values p:last-child{margin-bottom:0}
+.founder-quote{margin:40px 0 0;padding:clamp(22px,5vw,40px);border-left:4px solid var(--gold);background:var(--green);color:#fff}
+.founder-quote blockquote{margin:0;font:clamp(1.4rem,3vw,2rem)/1.4 Georgia,serif}
+.founder-quote figcaption{margin-top:16px;color:#e5c78b}
+.founder-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.founder-values>div{background:#faf9f2;border-top:3px solid #ac8e4c;padding:clamp(22px,4vw,38px)}
+.founder-invitation .actions{margin:0}
+@media(max-width:760px){
+  .founder-hero,.founder-values{grid-template-columns:1fr}
+  .founder-hero .actions{margin-bottom:0}
+}
+
+/* Community photos */
+.community-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.community-home { gap: clamp(24px, 5vw, 72px); }
+.community-home .community-photo { max-width: 560px; }
+.community-giving { max-width: 420px; margin-block: 24px; }
